@@ -1,0 +1,14 @@
+Windows setup
+Extract the entire ZIP. Open the folder containing package.json in VS Code.
+Install Node.js 24 if needed. Open a Command Prompt terminal in that folder.
+
+First run (requires internet)
+  npm ci
+  npm run dev -- --open
+
+Next time
+  npm run dev -- --open
+
+Keep the terminal open. Press Ctrl+C to stop the local website.
+To rebuild the production files in dist, run npm run build.
+These are frontend demos. They do not take real payments.
